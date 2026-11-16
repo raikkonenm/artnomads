@@ -28,6 +28,7 @@ export type Interview = {
   dateTime: string;
   image: InterviewImage;
   heroImage: InterviewImage;
+  homeImage?: InterviewImage & { objectFit?: "cover" | "contain"; background?: string };
   ogImage: InterviewImage;
   metaDescription: string;
   eyebrow: string;

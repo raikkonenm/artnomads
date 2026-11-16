@@ -131,5 +131,14 @@ export const CHUNKOOK_LEE_INTERVIEW = {
     "height": 2400,
     "caption": "Chunkook Lee, Cherry Tomato. Image supplied by the artist.",
     "alt": "A curving silver frame surrounds a branching stem bearing pale yellow and pink fruits."
+  },
+  "homeImage": {
+    "src": "/interviews/chunkook-lee/cherry-tomato.webp",
+    "width": 1920,
+    "height": 2400,
+    "caption": "Chunkook Lee, Cherry Tomato. Image supplied by the artist.",
+    "alt": "A curving silver frame surrounds a branching stem bearing pale yellow and pink fruits.",
+    "objectFit": "contain",
+    "background": "#eaebef"
   }
 } satisfies Interview;

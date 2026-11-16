@@ -138,5 +138,14 @@ export const KAJA_CLARA_JOO_INTERVIEW = {
     "height": 2400,
     "caption": "Kaja Clara Joo. Photo: © Kaja Clara Joo.",
     "alt": "Kaja Clara Joo standing beside sculptural works in an exhibition space."
+  },
+  "homeImage": {
+    "src": "/interviews/kaja-clara-joo/dwellings.webp",
+    "width": 2200,
+    "height": 1409,
+    "caption": "Kaja Clara Joo, All These Dwellings Are Temporary, 2026. Exhibition view: Korean Cultural Forum Austria. Photo: © Kaja Clara Joo.",
+    "alt": "Two overlapping projections show an outstretched hand and a tangle of bare branches in a dark gallery.",
+    "objectFit": "contain",
+    "background": "#171717"
   }
 } satisfies Interview;
