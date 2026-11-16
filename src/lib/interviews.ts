@@ -1,6 +1,9 @@
 import type { Interview, InterviewImage, InterviewQuestion } from "./interview-types";
 import { JINGYAN_DING_INTERVIEW } from "./jingyan-ding-interview";
 import { ANGELA_LEYVA_INTERVIEW } from "./angela-leyva-interview";
+import { MARIA_KOSHENKOVA_INTERVIEW } from "./maria-koshenkova-interview";
+import { KAJA_CLARA_JOO_INTERVIEW } from "./kaja-clara-joo-interview";
+import { CHUNKOOK_LEE_INTERVIEW } from "./chunkook-lee-interview";
 
 export type { Interview, InterviewImage, InterviewQuestion } from "./interview-types";
 
@@ -148,6 +151,9 @@ export const INTERVIEWS: readonly Interview[] = [
   },
   JINGYAN_DING_INTERVIEW,
   ANGELA_LEYVA_INTERVIEW,
+  MARIA_KOSHENKOVA_INTERVIEW,
+  KAJA_CLARA_JOO_INTERVIEW,
+  CHUNKOOK_LEE_INTERVIEW,
 ];
 
 export function getLatestInterviews(count = 2) {
