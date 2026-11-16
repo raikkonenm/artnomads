@@ -6,11 +6,11 @@ export const MARIA_KOSHENKOVA_INTERVIEW = {
   "title": "Knowing When to Stop",
   "excerpt": "On a glass kept from her grandparents’ home, the limits of working at the furnace, and the way sculpture shapes a room.",
   "heroImage": {
-    "src": "/interviews/maria-koshenkova/fauns-flesh.webp",
-    "width": 1426,
-    "height": 2400,
-    "caption": "Maria Koshenkova, Faun’s Flesh (Arena Rosada). Photo: Kurt Rodahl Hoppe.",
-    "alt": "A pink and amber glass sculpture suspended from a strap against a pale background."
+    "src": "/interviews/maria-koshenkova/portrait.webp",
+    "width": 1122,
+    "height": 1402,
+    "caption": "Maria Koshenkova. Photo: Davy Denke.",
+    "alt": "Maria Koshenkova seated beside a large yellow, burgundy and green glass sculpture, holding its curving surface."
   },
   "eyebrow": "Glass / Memory / Space",
   "intro": "In her grandparents’ apartment, Maria Koshenkova spent weeks deciding what to keep. One drinking glass found its way into her sculpture Faun’s Flesh (Arena Rosada). At the furnace, she faces a different decision. She would often like to keep working when the glassblowers are ready to stop. In this conversation with Art Curatorial Nomads, the Copenhagen-based sculptor talks about what brings a work to an end, what makes a visitor bend down, and what a photograph can tell us if it shows enough of the room.",
