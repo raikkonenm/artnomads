@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      {
+        source: "/interview/:path*",
+        destination: "/interviews/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     const staticAssetHeaders = [
       {

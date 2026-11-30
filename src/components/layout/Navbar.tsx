@@ -11,7 +11,7 @@ import { ForArtistsMenu } from "./ForArtistsMenu";
 const leftNav = [
   { label: "Exhibitions", href: "/exhibitions" },
   { label: "Network", href: "/#network" },
-  { label: "Interview", href: "/interview" },
+  { label: "Interviews", href: "/interviews" },
 ];
 
 const contactHref = "/#contact";
@@ -80,8 +80,8 @@ export function Navbar() {
               <li key={item.href} className={item.label === "Exhibitions" ? "group relative" : undefined}>
                 <Link
                   href={item.href}
-                  aria-current={item.href === "/interview" && pathname.startsWith("/interview") ? "page" : undefined}
-                  className={cn(s.desktopLink, "transition-opacity duration-300 hover:opacity-100", item.href === "/interview" && pathname.startsWith("/interview") ? "opacity-100" : "opacity-70")}
+                  aria-current={item.href === "/interviews" && pathname.startsWith("/interviews") ? "page" : undefined}
+                  className={cn(s.desktopLink, "transition-opacity duration-300 hover:opacity-100", item.href === "/interviews" && pathname.startsWith("/interviews") ? "opacity-100" : "opacity-70")}
                 >
                   {item.label}
                 </Link>
@@ -194,7 +194,7 @@ export function Navbar() {
                     <Link
                       href={item.href}
                       onClick={() => setMenuOpen(false)}
-                      aria-current={item.href === "/interview" && pathname.startsWith("/interview") ? "page" : undefined}
+                      aria-current={item.href === "/interviews" && pathname.startsWith("/interviews") ? "page" : undefined}
                       className="flex items-center py-[0.85rem]"
                     >
                       <span className="min-w-0 font-display text-[1.75rem] font-medium leading-none">

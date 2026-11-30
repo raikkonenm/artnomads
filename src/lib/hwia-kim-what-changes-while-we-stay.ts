@@ -51,7 +51,21 @@ export const HWIA_KIM_INTERVIEW = {
         "The esca is the organ a deep-sea anglerfish uses to lure other creatures. I think of the tentacle as a beckoning hand. Drawn in by the light, you watch to see what the sculpture will do. From the sculpture’s side, how long you stay matters, too. I liked the slight uncertainty about which of you has the other’s attention. Watching technology develop so quickly and extend its reach, I kept wanting to go down into the deep sea. I wanted to spend more time looking at a one-to-one relationship in which one being enters the very body of another. That’s where my thinking about the pace of the work began.",
         "In practice, I was the one who spent the longest finding that pace. I spent the whole of midsummer with the tentacles in a small, dark room. Each time I adjusted the timing, even slightly, I had to wait through the interval again to see how the movement had changed. I didn’t always enjoy the wait. But often, after watching for a while, I preferred a movement that had just emerged to the one I’d planned, and I changed my mind. Looking back, I think the sculpture and I were already experiencing, in that room, the relationship I thought I wanted visitors to have with it.",
         "When I put the work in a bright, spacious gallery, I found that the relationship I’d felt in the room didn’t come about so easily. A visitor is meeting for the first time a tentacle I got to know over many days. Of course they’ll form a different relationship with it, and I think they should. I’d like to keep adjusting the kind of space in which someone first notices the light and the distance from which they wait for movement."
-      ]
+      ],
+      "images": [
+        {
+          "src": "/interviews/hwia-kim-what-changes-while-we-stay/esca-installation.webp",
+          "width": 2000,
+          "height": 1069,
+          "caption": "Hwia Kim, ESCA, 2026. Image from the artist-supplied portfolio.",
+          "alt": "Two pale, tentacled robotic sculptures face one another inside a dark gallery lined with vertical cables.",
+          "artwork": {
+            "title": "ESCA",
+            "year": 2026
+          }
+        }
+      ],
+      "layout": "wide"
     },
     {
       "id": "question-2",
@@ -62,7 +76,21 @@ export const HWIA_KIM_INTERVIEW = {
         "In What if two eyes don’t work together?, there’s one camera at the front. What moves are the images of two eyes. If one person stands there, both eyes follow them. When two or more people come into view, each eye picks someone at random and can follow them separately. In Extrusion and Unbinding Bodies, I put a camera at the end of each robotic arm. There’s a difference between choosing two people within a single view and having two eyes in different places, each moving in response to what it sees. Every time an arm moves, the place from which its eye sees the world changes, too.",
         "At first I was interested in how my own perception changed when it was mediated by technology. As I made the robotic arms, I became as curious about how an arm had come to move as a being quite unlike my own arm as I was about its origins in the human body. In Unbinding Bodies, I was drawn to the emergence of a body different from the original. In ESCA, I became aware of what that new being does to me in turn. I thought of luminous bacteria living in the body of a deep-sea anglerfish, or of a male anglerfish fused to the body of a female. They remain distinct beings, yet in a relationship like that it’s hard to say where I end and the other begins.",
         "I use the plural “entities” when I talk about ESCA. Each tentacle has its own camera and system. The wires vary in length and tension, so even the same code produces different movements. Yet when one tentacle shakes, sometimes the body shakes with it and the movement carries into other parts. Seeing that changed my own decisions about the next movement. With the two eyes, I was asking what we choose to look at. Now the question comes back to me: while I was paying attention, how did the being I was watching change my own movements and judgement?"
-      ]
+      ],
+      "images": [
+        {
+          "src": "/interviews/hwia-kim-what-changes-while-we-stay/two-eyes.webp",
+          "width": 738,
+          "height": 1106,
+          "caption": "Hwia Kim, What if two eyes don’t work together?, 2021. Image from the artist-supplied portfolio.",
+          "alt": "Two screens showing human eyes are mounted at different heights on an open metal framework.",
+          "artwork": {
+            "title": "What if two eyes don’t work together?",
+            "year": 2021
+          }
+        }
+      ],
+      "layout": "wide"
     },
     {
       "id": "question-3",
@@ -74,7 +102,32 @@ export const HWIA_KIM_INTERVIEW = {
         "Nestled in the gaps in these reconstructed frameworks are forms taken from the body of an actual yoga practitioner. I photographed and 3D-scanned the practitioner’s postures, then used the digital data to 3D-print sculptural pieces and give them a chrome coating. A form that began with a human body reappears, through those transformations, as an unfamiliar material. Fragments of it remain among the mechanical structures.",
         "I came to the ideas of inversion in Headstand, connection in Bridge Pose, and presence and absence in Chair Pose through reading myths and philosophical texts about the asanas. Chair Pose in particular draws on the story of King Rama: someone is absent, yet somehow still there. An important starting point for me was the monism I found in yoga philosophy’s understanding of the body. Within that, I wanted to explore the tensions between mind and body, the material and the immaterial, and human beings and the technologies derived from them. The body comes from a single posture, yet its two arms each look and move in different directions.",
         "I think watching visitors gets me closer to an answer about which sensation survives. At first they’re intrigued by this unfamiliar being that responds to them. Then they hear that it’s a yoga posture, and suddenly they look somewhere else. Are these the hips? Is this the waist? Would that be the shoulder, then? What struck me was how someone who’d been looking at a machine a moment earlier was now searching it for something like their own body. How much of the body’s outline remains doesn’t quite explain that moment."
-      ]
+      ],
+      "images": [
+        {
+          "src": "/interviews/hwia-kim-what-changes-while-we-stay/bridge-pose.webp",
+          "width": 1579,
+          "height": 1231,
+          "caption": "Hwia Kim, Setu Bandha Sarvangasana (Bridge Pose), 2024. Image from the artist-supplied portfolio.",
+          "alt": "Curved metal pipes form an arch with articulated robotic arms and reflective body fragments.",
+          "artwork": {
+            "title": "Setu Bandha Sarvangasana (Bridge Pose)",
+            "year": 2024
+          }
+        },
+        {
+          "src": "/interviews/hwia-kim-what-changes-while-we-stay/chair-pose.webp",
+          "width": 1579,
+          "height": 1231,
+          "caption": "Hwia Kim, Utkatasana (Chair Pose), 2024. Image from the artist-supplied portfolio.",
+          "alt": "An upright robotic sculpture with two raised mechanical arms and long, looping metal tubes stands on a circular base.",
+          "artwork": {
+            "title": "Utkatasana (Chair Pose)",
+            "year": 2024
+          }
+        }
+      ],
+      "layout": "paintingPair"
     },
     {
       "id": "question-4",
@@ -106,7 +159,21 @@ export const HWIA_KIM_INTERVIEW = {
         "If a motor is too erratic, I change the code. If a wire is slack, I tighten it. Sometimes, though, I watch a movement for a while, find I like it, and change my original idea. I want the mechanism to run as reliably as possible, but setting a motor’s position is a different matter from deciding what someone will feel when they see it move. That’s why making a work often feels to me like wrestling with the sculpture.",
         "With ESCA, I approached time differently from the beginning. In galleries, I’ve often felt that people want to see an immediate response and don’t particularly want one work to hold them for long. With Headstand, I refined the response to keep that brief encounter alive. This time, I wanted to put a work in the room that would change only if you stayed beside it. Someone passing by might remember just the light. Someone who stays may feel, as the tentacle starts moving again, that their own body has been there for that whole interval. Leaving room between those two experiences was new for me.",
         "When a machine has been running for a long time, it sheds metal filings and gets grimy. I replace worn parts and glue things back on when they come loose. For me, adjusting a work as it meets visitors and tending to a body worn down by use go together. Sometimes it feels like a baby, sometimes like an elderly person in my care. That’s why the point at which I think I’ve finished making a piece feels like the beginning. Only then do I start to see how this child will move through the world and whom it will meet."
-      ]
+      ],
+      "images": [
+        {
+          "src": "/interviews/hwia-kim-what-changes-while-we-stay/headstand.webp",
+          "width": 1579,
+          "height": 1231,
+          "caption": "Hwia Kim, Shirshasana (Headstand), 2024. Image from the artist-supplied portfolio.",
+          "alt": "A luminous layered body with two robotic arms stands between dark arches in an exhibition space.",
+          "artwork": {
+            "title": "Shirshasana (Headstand)",
+            "year": 2024
+          }
+        }
+      ],
+      "layout": "wide"
     },
     {
       "id": "question-6",
@@ -117,7 +184,21 @@ export const HWIA_KIM_INTERVIEW = {
         "In our recent group project BODYLOAD, we connected electromyography sensors to a claw machine. We invited four people to develop instructions for the machine’s four axes, drawing on everyday movements already familiar to their own bodies. A gesture that feels natural to the person devising the instructions might not suit the body of the visitor trying to follow them. Even when the machine responds, the movement can still feel quite uncomfortable. Watching how the machine reacts, visitors adjust their bodies and gradually learn the movement anew. They set out to make the same gesture, and in the attempt an entirely different movement emerges. That divergence was what we wanted to find.",
         "When I’m wrestling with a sculpture on my own, I get deeply absorbed in what passes between the two of us. Working as a team, we could look together at how the histories of industrialisation and consumption are present in an interface as familiar as a claw machine, and at the contexts in which biometric data are used. The work could also be read in terms of labour or the standardisation of bodies. What came to matter to me in an unexpected way was cooperation. I saw it in the moment when, beyond operating the interface, people waited, adjusted their bodies and reached a goal together within a shared structure. I’d like to think a little longer about exactly what that means for the work.",
         "One exhibition I can confirm is Gwangye Chungdol (관계추돌), which opens on 27 March 2027 at Surim Art Center and runs until 27 April. Three pieces from Unbinding Bodies will be shown alongside other kinetic and interactive works. What excites me is how completely the conditions that set the works in motion will overlap. A camera on my sculpture could trigger another work’s movement. My piece could draw power from another piece. The movement of one work could set off a light in another. We’ve agreed on rules in advance, but they may change during installation, and both the artists and the curator are open to that. I’m curious to see what we’ll decide to change once the works meet in the space. Even when there are no visitors, this ecology of works will carry on. I’m looking forward to seeing what happens within it."
-      ]
+      ],
+      "images": [
+        {
+          "src": "/interviews/hwia-kim-what-changes-while-we-stay/esca-tentacle.webp",
+          "width": 2000,
+          "height": 1069,
+          "caption": "Hwia Kim, ESCA, 2026. Image from the artist-supplied portfolio.",
+          "alt": "A small luminous mechanism surrounded by translucent fibres extends thin red wires into a pale, softly focused space.",
+          "artwork": {
+            "title": "ESCA",
+            "year": 2026
+          }
+        }
+      ],
+      "layout": "wide"
     }
   ],
   "about": "Hwia Kim is a South Korean artist working with interactive sculpture, robotics, performance and installation. Her practice investigates how bodies, perception and technical systems change through their relations. This interview draws on ESCA, City in Swell, Unbinding Bodies and related experiments.",

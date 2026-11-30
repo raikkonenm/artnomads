@@ -60,7 +60,17 @@ export const GOYONA_JUNG_INTERVIEW = {
         "Following: Floating Gazes is the title of my 2024 solo exhibition, rather than an individual artwork. In this exhibition, I explored the gaze directed toward others and the position of the observer.",
         "When working from images found online, I often crop the original image to create a composition that draws attention to specific details. I also sometimes remove the background to eliminate contextual information and bring the subject into greater focus.",
         "Through these changes, I shift the viewer's attention away from the original context and toward the act of looking itself. I am interested in how subtle changes in framing can alter the way we perceive someone else's life, and how our position as observers shapes the meaning of an image."
-      ]
+      ],
+      "images": [
+        {
+          "src": "/interviews/goyona-jung-from-following-to-framing/sunday.webp",
+          "width": 1087,
+          "height": 1748,
+          "caption": "Goyona Jung, Me on Sunday, 2024. Oil on canvas, 116.8 × 72.7 cm. Courtesy of the artist and PEYTO Gallery.",
+          "alt": "A cropped view of a reclining figure and bedding beside a bright window."
+        }
+      ],
+      "layout": "wide"
     },
     {
       "id": "question-3",
@@ -111,11 +121,15 @@ export const GOYONA_JUNG_INTERVIEW = {
       ],
       "images": [
         {
-          "src": "/interviews/goyona-jung-from-following-to-framing/sunday.webp",
-          "width": 1087,
-          "height": 1748,
-          "caption": "Goyona Jung, Me on Sunday, 2024. Oil on canvas, 116.8 × 72.7 cm. Courtesy of the artist and PEYTO Gallery.",
-          "alt": "A cropped view of a reclining figure and bedding beside a bright window."
+          "src": "/interviews/goyona-jung-from-following-to-framing/perfect-moment.webp",
+          "width": 1206,
+          "height": 1640,
+          "caption": "Goyona Jung, Perfect Moment, 2026. Oil on canvas. Courtesy of the artist and PEYTO Gallery.",
+          "alt": "An overhead view of hands preparing food among green plates, flowers and a patterned tablecloth.",
+          "artwork": {
+            "title": "Perfect Moment",
+            "year": 2026
+          }
         }
       ],
       "layout": "wide"

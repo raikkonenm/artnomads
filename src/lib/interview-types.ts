@@ -4,6 +4,7 @@ export type InterviewImage = {
   height: number;
   alt: string;
   caption: string;
+  creditLinks?: readonly { href: string; label: string }[];
   artwork?: { title: string; year: number };
 };
 

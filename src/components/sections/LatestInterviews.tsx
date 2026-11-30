@@ -19,23 +19,23 @@ export function LatestInterviews() {
               const image = interview.homeImage ?? interview.heroImage;
               return (
               <article className={s.story} key={interview.slug}>
-                <Link href={`/interview/${interview.slug}`} className={s.image} style={{ background: interview.homeImage?.background }} aria-label={`Read interview with ${interview.artist}`}>
+                <Link href={`/interviews/${interview.slug}`} className={s.image} style={{ background: interview.homeImage?.background }} aria-label={`Read interview with ${interview.artist}`}>
                   <Image src={image.src} alt={image.alt} width={image.width} height={image.height} style={{ objectFit: interview.homeImage?.objectFit }} sizes="(max-width: 760px) calc(100vw - 48px), (max-width: 1023px) 46vw, (max-width: 1859px) 42vw, 796px" />
                 </Link>
                 <div className={s.body}>
                   <p className={s.label}>{interview.kind === "dialogue" ? "Dialogue" : "Interview"}</p>
                   <div className={s.meta}>
-                    <h3><Link href={`/interview/${interview.slug}`}>{interview.artist}</Link></h3>
+                    <h3><Link href={`/interviews/${interview.slug}`}>{interview.artist}</Link></h3>
                     <p className={s.title}>{interview.title}</p>
                     <time className={s.date} dateTime={interview.dateTime}>{interview.date}</time>
                   </div>
-                  <Link href={`/interview/${interview.slug}`} className={s.read} aria-label={`Read interview with ${interview.artist}`}><span aria-hidden="true">→</span> Read interview</Link>
+                  <Link href={`/interviews/${interview.slug}`} className={s.read} aria-label={`Read interview with ${interview.artist}`}><span aria-hidden="true">→</span> Read interview</Link>
                 </div>
               </article>
               );
             })}
           </div>
-          <Link href="/interview" className={s.viewAll}>VIEW ALL INTERVIEWS <span aria-hidden="true">↗</span></Link>
+          <Link href="/interviews" className={s.viewAll}>VIEW ALL INTERVIEWS <span aria-hidden="true">↗</span></Link>
         </div>
       </div>
     </section>

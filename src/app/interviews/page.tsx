@@ -5,7 +5,8 @@ import { INTERVIEWS } from "@/lib/interviews";
 import s from "./interview.module.css";
 
 export const metadata: Metadata = {
-  title: "Interview",
+  title: "Interviews",
+  alternates: { canonical: "/interviews" },
   description: "Conversations with artists on the ideas, materials and decisions behind their work. Interviews by Art Curatorial Nomads.",
 };
 
@@ -16,7 +17,7 @@ export default function InterviewPage() {
     <div className={s.index}>
       <div className={s.container}>
         <header className={s.indexHeader}>
-          <h1>INTERVIEW</h1>
+          <h1>INTERVIEWS</h1>
           <p>Conversations with artists.<br />A closer look at the work.</p>
         </header>
 
@@ -28,7 +29,7 @@ export default function InterviewPage() {
           <div className={s.cardGrid}>
             {[...INTERVIEWS].reverse().map(interview => (
               <article className={s.card} key={interview.slug}>
-                <Link className={s.cardLink} href={`/interview/${interview.slug}`}>
+                <Link className={s.cardLink} href={`/interviews/${interview.slug}`}>
                   <div className={s.cardImage}>
                     <Image src={interview.image.src} alt={interview.image.alt} width={interview.image.width} height={interview.image.height} priority />
                   </div>

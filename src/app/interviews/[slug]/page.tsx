@@ -18,7 +18,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${interview.artist}: ${interview.title}`,
     description: interview.metaDescription,
-    openGraph: { title: `${interview.artist}: ${interview.title}`, type: "article", images: [{ url: interview.ogImage.src, width: interview.ogImage.width, height: interview.ogImage.height, alt: interview.ogImage.alt }] },
+    alternates: { canonical: `/interviews/${interview.slug}` },
+    openGraph: { title: `${interview.artist}: ${interview.title}`, url: `/interviews/${interview.slug}`, type: "article", images: [{ url: interview.ogImage.src, width: interview.ogImage.width, height: interview.ogImage.height, alt: interview.ogImage.alt }] },
   };
 }
 
@@ -27,11 +28,12 @@ function Photo({ image, className = "", priority = false, sizes = "(max-width: 7
   return (
     <figure className={`${s.photo} ${className}`}>
       <picture>
-        <source srcSet={`${image.src.replace(".webp", "-small.webp")} 900w, ${image.src} ${image.width}w`} sizes={sizes} type="image/webp" />
+        <source srcSet={image.width > 900 ? `${image.src.replace(".webp", "-small.webp")} 900w, ${image.src} ${image.width}w` : `${image.src} ${image.width}w`} sizes={sizes} type="image/webp" />
         <Image src={image.src} alt={image.alt} width={image.width} height={image.height} priority={priority} />
       </picture>
       <figcaption>
         {image.artwork && titleIndex >= 0 ? <>{image.caption.slice(0, titleIndex)}<em>{image.artwork.title}</em>{image.caption.slice(titleIndex + image.artwork.title.length)}</> : image.caption}
+        {image.creditLinks?.map(link => <span key={link.href}> <a href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a>.</span>)}
       </figcaption>
     </figure>
   );
@@ -71,7 +73,7 @@ export default async function ArtistInterviewPage({ params }: { params: Promise<
     <article className={s.article}>
       <div className={s.container}>
         <div className={s.breadcrumb}>
-          <Link href="/interview"><span aria-hidden="true">←</span> All interviews</Link>
+          <Link href="/interviews"><span aria-hidden="true">←</span> All interviews</Link>
           <span>{interview.kind === "dialogue" ? "Dialogue" : "Conversation"} {interview.number}</span>
         </div>
 
@@ -121,7 +123,7 @@ export default async function ArtistInterviewPage({ params }: { params: Promise<
               <p className={s.editorNote}>{interview.editorNote}</p>
             </div>
           </div>
-          <Link href="/interview" className={s.backLink}>All interviews <span aria-hidden="true">↗</span></Link>
+          <Link href="/interviews" className={s.backLink}>All interviews <span aria-hidden="true">↗</span></Link>
         </footer>
       </div>
     </article>
