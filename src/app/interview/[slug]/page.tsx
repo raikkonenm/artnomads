@@ -47,7 +47,7 @@ function Question({ item, index, artist }: { item: InterviewQuestion; index: num
       </div>
       <div className={s.answer}>
         <h2 id={`${item.id}-title`}>{item.question}</h2>
-        {paragraphs.map((paragraph, paragraphIndex) => <p key={paragraphIndex}>{paragraphIndex === 0 && <span className={s.speaker}>{artist}</span>}{paragraph}</p>)}
+        {paragraphs.map((paragraph, paragraphIndex) => <p key={paragraphIndex}>{paragraphIndex === 0 && <span className={s.speaker}>{item.speaker ?? artist}</span>}{paragraph}</p>)}
         {item.note && <p className={s.questionNote}>{item.note.text}{item.note.link && <> <a href={item.note.link.href} target="_blank" rel="noopener noreferrer">{item.note.link.label} <span aria-hidden="true">↗</span></a></>}</p>}
       </div>
     </div>
@@ -72,7 +72,7 @@ export default async function ArtistInterviewPage({ params }: { params: Promise<
       <div className={s.container}>
         <div className={s.breadcrumb}>
           <Link href="/interview"><span aria-hidden="true">←</span> All interviews</Link>
-          <span>Conversation {interview.number}</span>
+          <span>{interview.kind === "dialogue" ? "Dialogue" : "Conversation"} {interview.number}</span>
         </div>
 
         <header className={s.articleHero}>
@@ -112,7 +112,7 @@ export default async function ArtistInterviewPage({ params }: { params: Promise<
 
         <footer className={s.artistFooter}>
           <div className={s.aboutArtist}>
-            <h2>About the artist</h2>
+            <h2>{interview.aboutLabel ?? "About the artist"}</h2>
             <div>
               <p>{interview.about}</p>
               <div className={s.artistLinks}>

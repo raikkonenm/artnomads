@@ -4,6 +4,11 @@ import { ANGELA_LEYVA_INTERVIEW } from "./angela-leyva-interview";
 import { MARIA_KOSHENKOVA_INTERVIEW } from "./maria-koshenkova-interview";
 import { KAJA_CLARA_JOO_INTERVIEW } from "./kaja-clara-joo-interview";
 import { CHUNKOOK_LEE_INTERVIEW } from "./chunkook-lee-interview";
+import { GOYONA_JUNG_INTERVIEW } from "./goyona-jung-from-following-to-framing";
+import { STEPH_HUANG_INTERVIEW } from "./steph-huang-what-a-price-cannot-measure";
+import { LI_HANWEI_INTERVIEW } from "./li-hanwei-the-space-behind-the-interface";
+import { CHUS_MARTINEZ_INTERVIEW } from "./chus-martinez-presence-is-not-a-metaphor";
+import { DAILY_LAZY_DIALOGUE } from "./interaction-without-the-power-to-change-the-rules";
 
 export type { Interview, InterviewImage, InterviewQuestion } from "./interview-types";
 
@@ -154,6 +159,11 @@ export const INTERVIEWS: readonly Interview[] = [
   MARIA_KOSHENKOVA_INTERVIEW,
   KAJA_CLARA_JOO_INTERVIEW,
   CHUNKOOK_LEE_INTERVIEW,
+  GOYONA_JUNG_INTERVIEW,
+  STEPH_HUANG_INTERVIEW,
+  LI_HANWEI_INTERVIEW,
+  CHUS_MARTINEZ_INTERVIEW,
+  DAILY_LAZY_DIALOGUE,
 ];
 
 export function getLatestInterviews(count = 2) {

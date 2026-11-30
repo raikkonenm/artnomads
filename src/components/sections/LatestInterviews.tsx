@@ -23,7 +23,7 @@ export function LatestInterviews() {
                   <Image src={image.src} alt={image.alt} width={image.width} height={image.height} style={{ objectFit: interview.homeImage?.objectFit }} sizes="(max-width: 760px) calc(100vw - 48px), (max-width: 1023px) 46vw, (max-width: 1859px) 42vw, 796px" />
                 </Link>
                 <div className={s.body}>
-                  <p className={s.label}>Interview</p>
+                  <p className={s.label}>{interview.kind === "dialogue" ? "Dialogue" : "Interview"}</p>
                   <div className={s.meta}>
                     <h3><Link href={`/interview/${interview.slug}`}>{interview.artist}</Link></h3>
                     <p className={s.title}>{interview.title}</p>

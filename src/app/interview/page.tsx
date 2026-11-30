@@ -10,6 +10,8 @@ export const metadata: Metadata = {
 };
 
 export default function InterviewPage() {
+  const dialogueCount = INTERVIEWS.filter(item => item.kind === "dialogue").length;
+  const interviewCount = INTERVIEWS.length - dialogueCount;
   return (
     <div className={s.index}>
       <div className={s.container}>
@@ -21,7 +23,7 @@ export default function InterviewPage() {
         <section aria-label="Artist interviews" className={s.archive}>
           <div className={s.archiveLabel}>
             <p>Artist conversations</p>
-            <span>{String(INTERVIEWS.length).padStart(2, "0")} {INTERVIEWS.length === 1 ? "interview" : "interviews"}</span>
+            <span>{String(interviewCount).padStart(2, "0")} interviews{dialogueCount > 0 && ` / ${String(dialogueCount).padStart(2, "0")} ${dialogueCount === 1 ? "dialogue" : "dialogues"}`}</span>
           </div>
           <div className={s.cardGrid}>
             {INTERVIEWS.map(interview => (
@@ -33,6 +35,7 @@ export default function InterviewPage() {
                   <div className={s.cardMeta}>
                     <span>{interview.artist}</span>
                   </div>
+                  {interview.kind === "dialogue" && <p className={s.cardDate}>Dialogue · Daily Lazy × ACN</p>}
                   <h2>{interview.title}</h2>
                   <p className={s.cardExcerpt}>{interview.excerpt}</p>
                   <p className={s.cardDate}><time dateTime={interview.dateTime}>{interview.date}</time></p>

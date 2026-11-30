@@ -8,6 +8,7 @@ export type InterviewImage = {
 };
 
 export type InterviewQuestion = {
+  speaker?: string;
   id: string;
   topic: string;
   question: string;
@@ -19,6 +20,8 @@ export type InterviewQuestion = {
 };
 
 export type Interview = {
+  kind?: "interview" | "dialogue";
+  aboutLabel?: string;
   slug: string;
   number: string;
   artist: string;
