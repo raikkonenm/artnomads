@@ -26,7 +26,7 @@ export default function InterviewPage() {
             <span>{String(interviewCount).padStart(2, "0")} interviews{dialogueCount > 0 && ` / ${String(dialogueCount).padStart(2, "0")} ${dialogueCount === 1 ? "dialogue" : "dialogues"}`}</span>
           </div>
           <div className={s.cardGrid}>
-            {INTERVIEWS.map(interview => (
+            {[...INTERVIEWS].reverse().map(interview => (
               <article className={s.card} key={interview.slug}>
                 <Link className={s.cardLink} href={`/interview/${interview.slug}`}>
                   <div className={s.cardImage}>

@@ -9,6 +9,7 @@ import { STEPH_HUANG_INTERVIEW } from "./steph-huang-what-a-price-cannot-measure
 import { LI_HANWEI_INTERVIEW } from "./li-hanwei-the-space-behind-the-interface";
 import { CHUS_MARTINEZ_INTERVIEW } from "./chus-martinez-presence-is-not-a-metaphor";
 import { DAILY_LAZY_DIALOGUE } from "./interaction-without-the-power-to-change-the-rules";
+import { HWIA_KIM_INTERVIEW } from "./hwia-kim-what-changes-while-we-stay";
 
 export type { Interview, InterviewImage, InterviewQuestion } from "./interview-types";
 
@@ -164,6 +165,7 @@ export const INTERVIEWS: readonly Interview[] = [
   LI_HANWEI_INTERVIEW,
   CHUS_MARTINEZ_INTERVIEW,
   DAILY_LAZY_DIALOGUE,
+  HWIA_KIM_INTERVIEW,
 ];
 
 export function getLatestInterviews(count = 2) {
