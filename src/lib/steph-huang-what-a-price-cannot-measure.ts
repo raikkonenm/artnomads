@@ -109,7 +109,7 @@ export const STEPH_HUANG_INTERVIEW = {
       "topic": "The price of sculpture",
       "question": "Your exhibition traces the labour that disappears behind the price of olive oil. The Plucking is itself made from hand-blown glass, steel and tin, and is presented in a commercial gallery. What, if anything, disappears behind the price of the sculpture?",
       "answer": [
-        "That’s such an interesting question! Just like a bottle of olive oil has so many invisible harvesters and mill workers behind it, this sculpture relies on a whole network of labour, my own overwork and endless trial and error, alongside the physical labour and years of accumulated skill from the glassblowers, studio assistant, and installation team. While gallery pricing operates according to the logic of the art market, production costs seldom capture the sheer amount of time that resists standard measurement."
+        "Just like a bottle of olive oil has so many invisible harvesters and mill workers behind it, this sculpture relies on a whole network of labour, my own overwork and endless trial and error, alongside the physical labour and years of accumulated skill from the glassblowers, studio assistant, and installation team. While gallery pricing operates according to the logic of the art market, production costs seldom capture the sheer amount of time that resists standard measurement."
       ],
       "images": [
         {
