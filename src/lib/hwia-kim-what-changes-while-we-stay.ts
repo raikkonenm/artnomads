@@ -30,13 +30,16 @@ export const HWIA_KIM_INTERVIEW = {
     "alt": "Close view of translucent sculptural surfaces, fine fibres, braided cables and mechanical components in ESCA."
   },
   "homeImage": {
-    "src": "/interviews/hwia-kim-what-changes-while-we-stay/esca.webp",
-    "width": 2000,
-    "height": 1333,
-    "caption": "Hwia Kim, ESCA, 2026, detail. Image supplied with the interview.",
-    "alt": "Close view of translucent sculptural surfaces, fine fibres, braided cables and mechanical components in ESCA.",
-    "objectFit": "contain",
-    "background": "#151a20"
+    "src": "/interviews/hwia-kim-what-changes-while-we-stay/esca-installation-home-v2.webp",
+    "width": 1600,
+    "height": 900,
+    "caption": "Hwia Kim, ESCA, 2026. Image from the artist-supplied portfolio.",
+    "alt": "Two pale, tentacled robotic sculptures face one another inside a dark gallery lined with vertical cables.",
+    "artwork": {
+      "title": "ESCA",
+      "year": 2026
+    },
+    "objectFit": "cover"
   },
   "metaDescription": "Artist Hwia Kim discusses ESCA, Unbinding Bodies, City in Swell, the care of mechanical sculpture and the relationships that emerge through time.",
   "eyebrow": "Attention / Bodies / Robotics",

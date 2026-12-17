@@ -42,17 +42,16 @@ export const OU_MING_INTERVIEW = {
     }
   },
   "homeImage": {
-    "src": "/interviews/ou-ming-where-ceramic-meets-plaster/love-city-embrace-ucca.webp",
-    "width": 2000,
-    "height": 1333,
-    "alt": "UCCA Clay installation view. Love City - Embrace is the central work, connecting orange-yellow and purple forms with curved plaster. Other sculptures stand on either side.",
-    "caption": "Ou Ming, Love City - Embrace, 2022 (center). Ceramic, plaster, water-based color paste, water. Installation view at UCCA Clay. Image credit © Studio Gallery and Ou Ming.",
+    "src": "/interviews/ou-ming-where-ceramic-meets-plaster/aesch-2-home-v2.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Two photographs of Aesch-2 in the supplied left-to-right arrangement. A dark magenta band sits above a pale rim in the right-hand photograph.",
+    "caption": "Ou Ming, Aesch-2, 2020. Image credit © Studio Gallery and Ou Ming.",
     "artwork": {
-      "title": "Love City - Embrace",
-      "year": 2022
+      "title": "Aesch-2",
+      "year": 2020
     },
-    "objectFit": "contain",
-    "background": "#3f3028"
+    "objectFit": "cover"
   },
   "metaDescription": "Ou Ming discusses water moving between ceramic and plaster, the changing color of Aesch-2, and preserving the material process in Love City-Embrace.",
   "eyebrow": "Ceramic / Plaster / Water",
