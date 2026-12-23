@@ -1,3 +1,5 @@
+import { SHOTA_YAMAUCHI_INTERVIEW } from "./shota-yamauchi-someone-elses-sweat";
+import { HUGO_GUERIN_INTERVIEW } from "./hugo-guerin-the-second-body-to-bend";
 import type { Interview, InterviewImage, InterviewQuestion } from "./interview-types";
 import { JINGYAN_DING_INTERVIEW } from "./jingyan-ding-interview";
 import { ANGELA_LEYVA_INTERVIEW } from "./angela-leyva-interview";
@@ -168,6 +170,8 @@ export const INTERVIEWS: readonly Interview[] = [
   DAILY_LAZY_DIALOGUE,
   HWIA_KIM_INTERVIEW,
   OU_MING_INTERVIEW,
+  SHOTA_YAMAUCHI_INTERVIEW,
+  HUGO_GUERIN_INTERVIEW,
 ];
 
 export function getLatestInterviews(count = 2) {
