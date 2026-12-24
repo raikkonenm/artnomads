@@ -147,7 +147,7 @@ export default function BodyIsTheForeignPlacePage() {
       <section id="about-artists" className="border-t border-black/10">
         <div className="container-gallery py-[var(--spacing-section)]">
           <p className="text-label mb-12 text-void/45">About the Artists</p>
-          <ArtDubaiArtists only={["Chunkook Lee"]} />
+          <ArtDubaiArtists only={["Chunkook Lee"]} showCaptions={false} />
         </div>
       </section>
 

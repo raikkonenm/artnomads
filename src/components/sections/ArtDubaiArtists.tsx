@@ -26,7 +26,7 @@ const artists = [
   },
 ];
 
-function ArtistImage({ artist }: { artist: (typeof artists)[number] }) {
+function ArtistImage({ artist, showCaption }: { artist: (typeof artists)[number]; showCaption: boolean }) {
   const [missing, setMissing] = useState(false);
 
   return (
@@ -47,14 +47,16 @@ function ArtistImage({ artist }: { artist: (typeof artists)[number] }) {
           />
         )}
       </div>
-      <figcaption className="mt-4 text-xs leading-[1.6] text-void/42">
-        {artist.caption}
-      </figcaption>
+      {showCaption && (
+        <figcaption className="mt-4 text-xs leading-[1.6] text-void/42">
+          {artist.caption}
+        </figcaption>
+      )}
     </figure>
   );
 }
 
-export function ArtDubaiArtists({ only }: { only?: string[] }) {
+export function ArtDubaiArtists({ only, showCaptions = true }: { only?: string[]; showCaptions?: boolean }) {
   const visibleArtists = only
     ? artists.filter((artist) => only.includes(artist.name))
     : artists;
@@ -67,7 +69,7 @@ export function ArtDubaiArtists({ only }: { only?: string[] }) {
           className="grid gap-12 border-t border-black/10 pt-10 lg:grid-cols-12 lg:gap-16"
         >
           <div className={artist.reverse ? "lg:col-start-8 lg:col-span-5" : "lg:col-span-5"}>
-            <ArtistImage artist={artist} />
+            <ArtistImage artist={artist} showCaption={showCaptions} />
           </div>
 
           <div
